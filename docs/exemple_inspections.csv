@@ -1,0 +1,6 @@
+﻿dum_number,bureau_code,sci_date,received_date,transitaire,product_1,product_2,product_3,status,first_inspection_date,last_inspection_date,sampling,laboratory_1,laboratory_2,laboratory_3,inspector,zone,comments,source_label
+3000520220000001,300,2022-07-31,2022-08-04,EURO MED TRANSIT,JOINT,COSMÉTIQUE,,Completed,2022-08-06,2022-08-08,Non,,,,Inspecteur 13,Casa,,SYNTHETIC_DEMO
+3090620220000002,309,2021-11-04,2021-11-04,EURO MED TRANSIT 28,CHAUSSURES,PIÈCES AUTOMOBILES,,Completed,2021-11-04,2021-11-07,Non,,,,Inspecteur 15,Casaport,,SYNTHETIC_DEMO
+3010220220000003,301,2021-03-01,2021-03-05,OCEAN CLEARANCE,BOIS,,,Rejected,,,Non,,,,Inspecteur 05,Casa Aéroport,,SYNTHETIC_DEMO
+3090820230000004,309,2022-02-07,2022-02-12,ATLAS TRANSIT,MACHINE,,,In schedule,2022-02-14,2022-02-15,Non,,,,Inspecteur 10,Casaport,,SYNTHETIC_DEMO
+4110920230000005,411,2021-09-09,2021-09-15,NORD SHIPPING 11,MEUBLE,,,Completed,2021-09-18,2021-09-18,Non,,,,Inspecteur 15,Tanger Med,,SYNTHETIC_DEMO
